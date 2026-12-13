@@ -14,7 +14,7 @@ live house-price predictor built on the two FINAL datasets.
 Simple Linear Regression is, by definition, a single-feature model.
 Per Project DARA's design, it is run here on exactly two features that
 matter most for a quick price read: Land Area and Location (via the
-already-encoded Area_PriceCode) -- NOT averaged across every feature.
+already-encoded Area_PriceCode) NOT averaged across every feature.
 """
 
 import numpy as np
